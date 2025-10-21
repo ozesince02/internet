@@ -94,5 +94,3 @@ Here’s your **complete end-to-end recap** of *“what happens when you type [w
 6. Caching ensures next visit is blazing fast.
 
 ---
-
-Would you like me to turn this into a **one-page visual summary or mind map** (with icons for each step — DNS, TCP, TLS, HTTP, rendering, caching) so it’s easier to memorize?
